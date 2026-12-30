@@ -1,0 +1,1 @@
+Ponha aqui os quatro áudios originais em WAV: emily.wav, joji.wav, quiet.wav e entombed.wav. Depois: python3 musicas4.py
