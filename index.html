@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>For Kau, Whenever I May Find Her</title>
+<meta name="description" content="Um pequeno filme interativo em pixel art sobre um primeiro encontro em Curitiba.">
+<meta name="theme-color" content="#0b070d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' shape-rendering='crispEdges'%3E%3Cpath fill='%23d9566c' d='M1 1h2v1h3V1h2v1h1v3H8v1H7v1H6v1H5v1H4V8H3V7H2V6H1V5H0V2h1z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="palco" role="application" aria-label="For Kau, Whenever I May Find Her. Toque ou clique nos círculos para mexer nas coisas. No teclado: setas para andar, Enter para interagir, Tab para percorrer os objetos, Esc para pausar.">
+<canvas id="jogo"></canvas><canvas id="ui" aria-hidden="true"></canvas>
+<div id="margens" aria-hidden="true"></div>
+<div id="carregando"><i><b id="barra"></b></i></div>
+</div>
+<script type="module" src="dist/jogo.js"></script>
+</body>
+</html>

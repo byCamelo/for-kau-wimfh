@@ -1,0 +1,14 @@
+{
+  "name": "for-kau",
+  "version": "2.4.0",
+  "private": true,
+  "type": "module",
+  "description": "For Kau, Whenever I May Find Her",
+  "scripts": {
+    "monta": "node monta.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
